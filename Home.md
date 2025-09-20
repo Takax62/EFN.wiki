@@ -1,0 +1,5 @@
+***The Story of EFN***
+
+Once, when I was programming in C++, I wanted to create a programming language that can do much things, but don't share it as the "BEST PROGRAMMING LANGUAGE", just like it was normal. EFN 0.0 actually exist, but in C++. When I wrote the simple functions, compatibility issues and bugs happened, so I stopped coding EFN 0.0. Later, when I was programming in Python, I wanted to retry, so I tried (the AI helped me in some functions). I was *messing* with Python and bugs. I needed a lot of variable assignments, functions and imports, while I kept its easy syntax. I wanted an interpreter, but I ran into bugs and lots of weird things, so I needed to stop writing it... For a moment, I paused programming EFN, I programmed my Discord Bot, then I came back with fresh brain and with new experiences, but with async functions, I **STILL** ran into problems. I quickly debugged the code and created a new color combination: ***GCW***. GCWPalette's GUI handler is ***EFN*** and its GCW power came from ***EFN*** too!
+
+> EFN stands for ***E***asy, ***F***ast, ***N***o need to compile.
