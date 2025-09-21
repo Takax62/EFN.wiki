@@ -110,7 +110,7 @@ jumpto(address)
 
 ***DANGER ZONE!***
 
-***RAISING A HARD ERROR ON WIDOWS:***
+***RAISING A HARD ERROR ON WINDOWS:***
 > ***ONLY TEST IT IN A SECURE ENVIRONMENT OR A VM, IT CAN CAUSE DATA LOSS!***
 ```
 raiseharderror(errorcode=0xC000021A, numberofparameters=0, unicodestringmask=0, parameters=None, validresponseoption=6)
